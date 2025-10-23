@@ -88,7 +88,7 @@ public class Store {
         System.out.println("\nEnter a product ID to add to your cart, or 'X' to return:");
         String input = scanner.nextLine().trim().toUpperCase();
 
-        if (input.equals("X")) {
+        if (input.equalsIgnoreCase("X")) {
             return;
         }
 
